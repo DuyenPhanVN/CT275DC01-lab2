@@ -9,11 +9,12 @@ function render_page_footer(bool $is_loggedin = false): void
         <p>
             <a href="add_quote.php">Thêm Trích dẫn</a> <->
                 <a href="view_quotes.php">Xem tất cả Trích dẫn</a> <->
+                    <a href="search.php">Tìm kiếm</a> <->
                     <a href="logout.php">Đăng xuất</a>
         </p>
     <?php else: ?>
         <hr>
-        <p><a href="/">Trang chủ</a> <-> <a href="login.php">Đăng nhập</a></p>
+        <p><a href="/">Trang chủ</a> <-> <a href="login.php">Đăng nhập</a> <-> <a href="search.php">Tìm kiếm</a></p>
     <?php endif; ?>
     </div><!-- container -->
     <div id="footer">Content &copy; 2025</div>
